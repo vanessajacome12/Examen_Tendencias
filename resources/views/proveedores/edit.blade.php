@@ -9,7 +9,7 @@
 
     <div class="card-body">
         @include('proveedores._form', [
-            'route' => route('proveedores.update', $proveedor->id),
+            'route' => route('proveedores.update', $proveedor), 
             'method' => 'PUT',
             'proveedor' => $proveedor
         ])
@@ -17,3 +17,4 @@
 </div>
 
 @endsection
+

@@ -22,12 +22,14 @@
 <body>
     <div id="app">
 
-        {{-- Aquí cargamos tu navbar moderno --}}
+        {{-- NAVBAR GLOBAL --}}
         @include('layouts.navbar')
 
+        {{-- CONTENIDO PRINCIPAL --}}
         <main class="py-4 container">
             @yield('content')
         </main>
+
     </div>
 </body>
 </html>
